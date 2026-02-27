@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>聯絡我們 | 箏音樂 HKPZE</title>
+    <meta name="description" content="聯絡箏音樂 - 尖沙咀廣東道188號港景匯商場2樓213A號鋪，電話：+852 2111 3115">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;700&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+    <!-- 導航欄 -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="/" class="logo">
+                <img src="images/logo.png" alt="箏音樂 HKPZE">
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="選單">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="/">首頁</a></li>
+                <li><a href="about.html">箏音樂</a></li>
+                <li><a href="products.html">箏產品</a></li>
+                <li><a href="performance.html">箏表演</a></li>
+                <li><a href="education.html">箏教育</a></li>
+                <li><a href="news.html">箏動向</a></li>
+                <li><a href="contact.html" class="active">聯絡我們</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 頁面標題 -->
+    <section class="page-header">
+        <div class="container">
+            <h1>聯絡我們</h1>
+            <nav class="breadcrumb">
+                <a href="/">首頁</a>
+                <span>/</span>
+                <span>聯絡我們</span>
+            </nav>
+        </div>
+    </section>
+
+    <!-- 聯絡內容 -->
+    <section class="contact-page">
+        <div class="container">
+            <div class="contact-grid-full">
+                <div class="contact-info-full">
+                    <h2>聯絡資訊</h2>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item-full">
+                            <div class="contact-icon">📍</div>
+                            <div class="contact-text">
+                                <h3>地址</h3>
+                                <p>尖沙咀廣東道188號港景匯商場2樓213A號鋪</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item-full">
+                            <div class="contact-icon">📞</div>
+                            <div class="contact-text">
+                                <h3>電話</h3>
+                                <p>+852 2111 3115</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item-full">
+                            <div class="contact-icon">📠</div>
+                            <div class="contact-text">
+                                <h3>傳真</h3>
+                                <p>+852 2111 2340</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item-full">
+                            <div class="contact-icon">✉️</div>
+                            <div class="contact-text">
+                                <h3>電郵</h3>
+                                <p>info@zhengmusic.com.hk</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-social">
+                        <h3>關注我們</h3>
+                        <a href="https://www.facebook.com/HKPZE" target="_blank" class="social-link">Facebook - 箏音樂</a>
+                        <a href="https://www.facebook.com/hkmusicroom" target="_blank" class="social-link">Facebook - Music Room</a>
+                    </div>
+                    
+                    <div class="contact-map" style="margin-top: 40px;">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3691.1693007516674!2d114.16762831544394!3d22.298673985325!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x340400f3c5c9f15b%3A0x2c5c5c5c5c5c5c5c!2s188%20Canton%20Rd%2C%20Tsim%20Sha%20Tsui!5e0!3m2!1szh-TW!2shk!4v1234567890" width="100%" height="300" style="border:0; border-radius: 8px;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <h2>發送訊息</h2>
+                    
+                    <form id="contactForm" action="#" method="POST">
+                        <div class="form-group">
+                            <label for="name">姓名 *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">電郵 *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">電話</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">主旨 *</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">訊息 *</label>
+                            <textarea id="message" name="message" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">發送訊息</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 頁腳 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="images/logo.png" alt="箏音樂">
+                    <p>香港古箏藝術學院</p>
+                </div>
+                <div class="footer-links">
+                    <a href="/">首頁</a>
+                    <a href="about.html">箏音樂</a>
+                    <a href="products.html">箏產品</a>
+                    <a href="performance.html">箏表演</a>
+                    <a href="education.html">箏教育</a>
+                    <a href="news.html">箏動向</a>
+                    <a href="contact.html">聯絡我們</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 箏音樂 HKPZE. 版權所有.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // 表單提交處理
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('感謝您的訊息！我們會盡快回覆。');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
